@@ -16,6 +16,10 @@ dark interface.
 ## Requirements
 - [Rust](https://www.rust-lang.org/tools/install) (cargo)
 - [fish shell](https://fishshell.com/) installed on your system
+- Linux distro
+
+## Caution
+it wouldn't do in windows! :(
 
 ## Build & Run
 ​```bash
