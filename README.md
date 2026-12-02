@@ -22,9 +22,11 @@ dark interface.
 it wouldn't do in windows! :(
 
 ## Build & Run
-​```bash
-git clone https://github.com/worthyforthe428-netizen/Electron-terminal.git
-cd Electron-terminal
-cargo build --release
-cargo run --release
+Install with​
+```bash
+curl -fsSL https://raw.githubusercontent.com/worthyforthe428-netizen/Electron-terminal/main/install.sh | bash
 ​```
+then when finished
+'''bash
+electron-terminal
+'''
