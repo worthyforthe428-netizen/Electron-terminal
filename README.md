@@ -22,11 +22,11 @@ dark interface.
 it wouldn't do in windows! :(
 
 ## Build & Run
-Install with​
+Install with
 ```bash
 curl -fsSL https://raw.githubusercontent.com/worthyforthe428-netizen/Electron-terminal/main/install.sh | bash
-​```
-then when finished
-'''bash
+```
+Then when finished
+```bash
 electron-terminal
-'''
+```
